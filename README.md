@@ -38,6 +38,14 @@ The base game is itself a mod. JSON defines blocks, items, creatures, recipes, a
 
 Terraced grass and exposed red soil show the new 8 by 8 pixel block textures. The combat frame below shows the textured Bandit Archer in motion.
 
+## Day and night
+
+| Warm afternoon | Clear midnight |
+| --- | --- |
+| ![Warm yellow sunlight on the savanna](Screenshots/WarmDay.png) | ![Stars above the same savanna under a deep-blue sky](Screenshots/ClearNight.png) |
+
+The same hillside under warm daylight and a clear, starry night.
+
 ## Combat and building
 
 | Combat | Building in the world editor |
