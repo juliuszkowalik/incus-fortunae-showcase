@@ -36,7 +36,7 @@ The base game is itself a mod. JSON defines blocks, items, creatures, recipes, a
 
 ![Pixel-textured savanna terrain under acacia trees](Screenshots/TexturedSavanna.png)
 
-Terraced grass and exposed red soil show the new terrain textures. The combat frame below shows the textured Bandit Archer in motion.
+Terraced grass and exposed red soil show the new 8 by 8 pixel block textures. The combat frame below shows the textured Bandit Archer in motion.
 
 ## Combat and building
 
