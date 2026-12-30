@@ -1,4 +1,4 @@
-﻿# Incus Fortunae
+# Incus Fortunae
 
 **A first-person voxel sandbox RPG about shaping a world and seeing how it responds.**
 
@@ -32,6 +32,12 @@ The base game is itself a mod. JSON defines blocks, items, creatures, recipes, a
 | --- | --- |
 | ![Terraced sand hills under a bright sky](Screenshots/Desert.png) | ![Snow-covered terrain with dark green conifers](Screenshots/SnowyForest.png) |
 
+## Base texture pass
+
+![Pixel-textured savanna terrain under acacia trees](Screenshots/TexturedSavanna.png)
+
+Terraced grass and exposed red soil show the new terrain textures. The combat frame below shows the textured Bandit Archer in motion.
+
 ## Combat and building
 
 | Combat | Building in the world editor |
@@ -39,4 +45,4 @@ The base game is itself a mod. JSON defines blocks, items, creatures, recipes, a
 | ![An enemy archer draws a bow in a grassy field](Screenshots/Combat.png) | ![A newly built tower in the editor's live world view](Screenshots/EditorBuilding.png) |
 | An enemy archer prepares a shot. | A tower built from blocks, with the editor's block palette and live view open. |
 
-*Screenshots captured in the playable development demo. Visuals and gameplay are still in development.*
+*Screenshots captured from the game and its renderer test scenes. Visuals and gameplay are still in development.*
