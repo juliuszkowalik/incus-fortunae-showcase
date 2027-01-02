@@ -1,56 +1,67 @@
 # Incus Fortunae
 
-**A first-person voxel sandbox RPG about shaping a world and seeing how it responds.**
+**A first person voxel sandbox RPG about shaping a world and seeing how it responds.**
 
-Incus Fortunae uses half-meter blocks for finer building. The aim is a world where a few systems interact in interesting ways. Trees can grow back, water flows, the weather changes visibility, and the same tools that make the base game are available to modders.
+![An archer and a swordsman face a demon, a minotaur and Cerberus under a red sky](Screenshots/HellBattle.png)
 
-![Autumn woodland in Incus Fortunae](Screenshots/AutumnForest.png)
+Incus Fortunae is built on its own engine. Its blocks are half a metre wide, for finer building. The aim is a small set of systems that interact in interesting ways, in a world drawn from folklore, and tools good enough that players can make their own creatures, lands and rules.
 
-## How it plays
+The game is in development. Everything described here is in the current build unless it is listed under [Not in the game yet](#not-in-the-game-yet).
 
-Explore procedurally generated terrain, gather materials, and build by breaking and placing blocks. Craft equipment and supplies, set up workbenches and chests, and plant trees where you want them to grow. The day and night cycle and changing weather affect how the same landscape feels.
+## Lands to explore
 
-Combat uses melee timing, guard, deflection, dodging, and bows. Play alone, host for friends, or use a dedicated server. A flat world and the in-game editor give builders a place to try ideas.
+Each world is endless and grows from a seed. Meadows, autumn woods, deserts, savannas, snow and swamps follow the climate. Magic has regions of its own: dryad forests, fairy groves and burning lands under a red sky. Rivers and lakes flow as real, finite water, the sun and moon cross the sky, and the weather brings rain, mist, thunder and golden haze.
 
-## Make a world of your own
+![Deer stand by a river in the dryad forest while a dryad looks on](Screenshots/DryadForest.png)
 
-The base game is itself a mod. JSON defines blocks, items, creatures, recipes, and biomes. Sandboxed Luau scripts add gameplay rules and reactions. Creators can supply models, textures, animations, sounds, and translations. The editor provides a live view for trying changes in a world.
+| Fairy grove | Snowy river |
+| --- | --- |
+| ![Unicorns by a lake under pink trees](Screenshots/FairyGrove.png) | ![A moose and wolves on the banks of a clear river in the snow](Screenshots/SnowyRiver.png) |
+
+| Savanna | Desert |
+| --- | --- |
+| ![Elephants and giraffes near the water](Screenshots/SavannaHerd.png) | ![Oryx on terraced dunes in the morning](Screenshots/DesertDunes.png) |
+
+![Storks fly over a river valley as the sun sets behind the trees](Screenshots/SunsetFlock.png)
+
+## Fights that ask for timing
+
+Chain light strikes or commit to a heavy one. Guard, deflect a blow at the right moment, dodge, and break your opponent's posture. Arrows fly in an arc, and drawing the bow costs stamina. Bandits keep camps in the wilds, and creatures such as the leshy, the rock troll, the gorgon and the minotaur each have moves of their own.
+
+| Leshy | Rock troll |
+| --- | --- |
+| ![A swordsman guards against a leshy at sunset](Screenshots/LeshyDuel.png) | ![A rock troll raises its fists among bandits in their camp at night](Screenshots/CampRaid.png) |
+
+## A place to live
+
+Gather, craft and build block by block. Put up fences and gates, a workbench, chests and a cauldron, and furnish a house with beds, tables, shelves, and chairs and benches to sit on. Chopped trees grow again from saplings. Cows, pigs, goats and horses come in different coats. Feed a wild horse until it trusts you, then ride it.
+
+![A rider passes a fenced pasture with cows, sheep, pigs and goats in front of a house](Screenshots/Homestead.png)
+
+| A furnished house | Riding by an autumn river |
+| --- | --- |
+| ![Two people sit at a table by lamplight at dusk](Screenshots/FurnishedHouse.png) | ![A rider on a pale horse on a grassy bank under golden trees](Screenshots/AutumnRide.png) |
+
+Play alone, host for friends, or run a dedicated server.
+
+## Make it your own
+
+The base game is itself a set of mods and uses only what any mod can use. JSON describes blocks, items, creatures, recipes and biomes. Sandboxed Luau scripts decide what they do. Models, textures, animations, sounds and translations are files too. The editor in the game has a live view of the world for building and trying changes, and a timeline for animations.
+
+![The editor with an animation timeline on the left and a live view of a farm on the right](Screenshots/Editor.png)
 
 ## Under the hood
 
 | Area | Technology |
 | --- | --- |
-| Engine and gameplay mechanics | Custom C++23 voxel engine and authoritative server |
+| Engine and game mechanics | Custom C++23 voxel engine with an authoritative server |
 | Graphics | Vulkan 1.3, Vulkan Memory Allocator, and Slang shaders compiled to SPIR-V |
 | Client and editor | SDL3 and Dear ImGui |
 | Mods and content | JSON definitions and sandboxed Luau |
 | Build and tests | CMake and Catch2 |
 
-## From the overworld
+## Not in the game yet
 
-| Desert | Snowy forest |
-| --- | --- |
-| ![Terraced sand hills under a bright sky](Screenshots/Desert.png) | ![Snow-covered terrain with dark green conifers](Screenshots/SnowyForest.png) |
+Villages, smelting and forging, growing crops and final bosses are planned or only ideas. Fishing has a first version. Models, textures and sounds are still changing.
 
-## Base texture pass
-
-![Pixel-textured savanna terrain under acacia trees](Screenshots/TexturedSavanna.png)
-
-Terraced grass and exposed red soil show the new 8 by 8 pixel block textures. The combat frame below shows the textured Bandit Archer in motion.
-
-## Day and night
-
-| Warm afternoon | Clear midnight |
-| --- | --- |
-| ![Warm yellow sunlight on the savanna](Screenshots/WarmDay.png) | ![Stars above the same savanna under a deep-blue sky](Screenshots/ClearNight.png) |
-
-The same hillside under warm daylight and a clear, starry night.
-
-## Combat and building
-
-| Combat | Building in the world editor |
-| --- | --- |
-| ![An enemy archer draws a bow in a grassy field](Screenshots/Combat.png) | ![A newly built tower in the editor's live world view](Screenshots/EditorBuilding.png) |
-| An enemy archer prepares a shot. | A tower built from blocks, with the editor's block palette and live view open. |
-
-*Screenshots captured from the game and its renderer test scenes. Visuals and gameplay are still in development.*
+*All pictures were rendered by the game's own engine with its current content. The scenes were staged for the camera: creatures and people were placed and posed, and the house, the farm and the arena of the first picture were built for it. None of them is retouched.*
